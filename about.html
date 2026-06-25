@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Kalpna Jewelry</title>
+<link rel="stylesheet" href="./style.css">
+
+<style>
+.about-section{
+    padding:120px 10% 60px;
+    min-height:100vh;
+}
+
+.about-banner{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.about-banner h1{
+    font-size:3rem;
+    color:gold;
+    margin-bottom:15px;
+}
+
+.about-banner p{
+    font-size:1.2rem;
+    color:#555;
+}
+
+.about-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about-content img{
+    width:100%;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.about-text h2{
+    color:goldenrod;
+    margin-bottom:15px;
+}
+
+.about-text p{
+    margin-bottom:15px;
+    line-height:1.8;
+}
+
+.why-choose{
+    margin-top:50px;
+}
+
+.why-choose h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:goldenrod;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.feature-box{
+    padding:20px;
+    text-align:center;
+    border:1px solid #ddd;
+    border-radius:10px;
+    background:#fff;
+}
+
+.feature-box h3{
+    color:goldenrod;
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+    .about-content{
+        grid-template-columns:1fr;
+    }
+
+    .about-banner h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="./img/kalpna logo.png" alt="" class="logo">
+        </a>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="bag-btn">
+        <a href="./myBag.html">
+            <button class="top-btn">Bag</button>
+        </a>
+    </div>
+</header>
+
+<!-- About Section -->
+<section class="about-section">
+
+    <div class="about-banner">
+        <h1>About Kalpna Jewelry</h1>
+        <p>Elegance • Beauty • Trust</p>
+    </div>
+
+    <div class="about-content">
+
+        <img src="./img/bridal two.webp" alt="Jewelry">
+
+        <div class="about-text">
+            <h2>Our Story</h2>
+
+            <p>
+                Welcome to Kalpna Jewelry. We are passionate about creating
+                beautiful jewelry that adds elegance and confidence to every
+                occasion.
+            </p>
+
+            <p>
+                From necklaces and bracelets to rings, earrings, watches,
+                and payals, our collection is carefully selected to provide
+                quality, style, and affordability.
+            </p>
+
+            <p>
+                Our mission is to make premium jewelry accessible to everyone
+                while maintaining exceptional customer satisfaction.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="why-choose">
+        <h2>Why Choose Us?</h2>
+
+        <div class="features">
+
+            <div class="feature-box">
+                <h3>Premium Quality</h3>
+                <p>Beautifully crafted jewelry with attention to detail.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>Affordable Prices</h3>
+                <p>Luxury designs at budget-friendly prices.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>Fast Delivery</h3>
+                <p>Reliable and secure shipping across Pakistan.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>Customer Support</h3>
+                <p>Friendly support for a smooth shopping experience.</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>Kalpna Jewelry</h3>
+            <p>Your trusted online store for modern Jewelry products at best prices.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Categories</h3>
+            <p>Necklace</p>
+            <p>Baraclate</p>
+            <p>Rings</p>
+            <p>Payal</p>
+            <p>Watch</p>
+            <p>Earings</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p>Email: kpsuthar@gmail.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Location: Karachi, Pakistan</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Kalpna Jewelry | All Rights Reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>
